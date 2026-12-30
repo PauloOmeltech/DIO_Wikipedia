@@ -1,108 +1,155 @@
 <!DOCTYPE html>
-<html lang="pt-br">
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Página Principal</title>
-    <link rel="stylesheet" href="assets/css/style.css"
+    <meta name="description" content="Artigo sobre desenvolvimento de software: metodologias, ciclo de vida, testes, produção e manutenção.">
+    <title>Desenvolvimento de Software – Wikipédia</title>
+    <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
-    <div>
-        <div class="logo">
-            <img src="assets/images/logo.png" width="200" />
-        </div>
-    </div>
+    <!-- WCAG 2.4.1: permite pular blocos repetidos -->
+    <a class="skip-link" href="#conteudo-principal">Pular para o conteúdo principal</a>
 
-    <div class="bar"></div>
+    <header>
+        <div class="logo">
+            <a href="index.html">
+                <img src="assets/images/logo.png" width="200" alt="Wikipédia, página principal">
+            </a>
+        </div>
+    </header>
+
+    <!-- Faixa apenas decorativa -->
+    <div class="bar" aria-hidden="true"></div>
 
     <div class="content">
-        <div class="sidebar">
-            <h2>Desenvolvimento de Software</h2>
+        <nav class="sidebar" aria-labelledby="titulo-navegacao">
+            <h2 id="titulo-navegacao">Desenvolvimento de Software</h2>
             <ul>
-                <li><a href="#">Metodologias</a></li>
-                <li><a href="#">Ciclo de Vida</a></li>
+                <li><a href="#metodologias">Metodologias</a></li>
+                <li><a href="#ciclo-de-vida">Ciclo de Vida</a></li>
             </ul>
-        </div>
+        </nav>
 
-        <div class="main">
-            <h2>Desenvolvimento de Software</h2>
-            <p>Desenvolvimento de software transforma necessidades dos usuários e objetivos de negócio em programas que podem ser usados, testados e mantidos. Na computação, abrange o trabalho que leva de uma ideia a um produto de software em funcionamento num sistema computacional. A equipe define objetivos e requisitos, avalia a viabilidade e projeta o programa. Segue-se a programação do código-fonte, acompanhada de testes e da preparação da versão a disponibilizar.</p>
-            <h2>Metodologias</h2>
-            <p>A escolha da metodologia depende das características técnicas e organizacionais do projeto e da equipe.</p>
-            <ul>
-                <li class="listamain">No método mais simples, conhecido em inglês como code and fix (programar e corrigir), um programador costuma trabalhar sozinho num projeto pequeno. Depois de ponderar brevemente a finalidade do programa, escreve o código e executa-o para ver se funciona. Quando termina, disponibiliza o produto. O método é útil para protótipos, mas não se presta a programas mais elaborados.</li>
-                <li class="listamain">No modelo em cascata, as fases seguem uma ordem: viabilidade, análise, projeto, desenvolvimento, garantia da qualidade e implantação. É possível regressar a fases anteriores, mas uma alteração identificada tarde pode obrigar a refazer trabalho.</li>
-                <li class="listamain">No desenvolvimento iterativo e incremental, o software é aperfeiçoado em ciclos sucessivos e as funcionalidades são entregues por incrementos. As abordagens de desenvolvimento ágil dão prioridade à entrega frequente de software funcional, à colaboração com as partes interessadas e à adaptação a mudanças nos requisitos. Incluem métodos e estruturas de trabalho como Scrum e programação extrema (XP). Os projetos de software de código aberto podem seguir processos e práticas diferentes, consoante os seus requisitos, a estrutura da comunidade e a forma como são governados.</li>
-            <h2>Ciclo de Vida</h2>
-            <p>Publicada em abril de 2026, a segunda edição da norma ISO/IEC/IEEE 12207 define processos para o ciclo de vida do software e substitui a de 2017. Discrimina atividades que podem ser usadas na aquisição, no fornecimento, no desenvolvimento, na operação e na manutenção, desde a conceção até à retirada de serviço. As equipes podem adaptar os processos à organização e ao ciclo de vida escolhido, pois a norma admite a aplicação em paralelo, em ciclos e por incrementos</p>
-            
-            <h3>Viabilidade</h3>
-            <p>Um estudo de viabilidade avalia se um projeto de software pode ser executado com os recursos e a capacidade técnica disponíveis e dentro das restrições da organização. Pode incluir a comparação de alternativas, a estimativa dos custos e do tempo de desenvolvimento, a identificação dos benefícios esperados e a avaliação dos riscos. A análise pode abranger cinco aspetos:</p>
-            <ul>
-                <li class="listamain">Viabilidade técnica: disponibilidade da tecnologia, da infraestrutura e dos conhecimentos necessários.</li>
-                <li class="listamain">Viabilidade económica: se os benefícios esperados justificam os custos de desenvolvimento e operação.</li>
-                <li class="listamain">Viabilidade operacional: se o software pode satisfazer as necessidades dos usuários e funcionar no ambiente previsto.</li>
-                <li class="listamain">Viabilidade legal: se o software respeita os requisitos legais e regulamentares aplicáveis.</li>
-                <li class="listamain">Viabilidade de calendário: se o projeto pode ser concluído no prazo exigido.</li>
-            </ul>
+        <main class="main" id="conteudo-principal" tabindex="-1">
+            <article aria-labelledby="titulo-artigo">
+                <h1 id="titulo-artigo">Desenvolvimento de Software</h1>
+                <p>Desenvolvimento de software transforma necessidades dos usuários e objetivos de negócio em programas que podem ser usados, testados e mantidos. Na computação, abrange o trabalho que leva de uma ideia a um produto de software em funcionamento num sistema computacional. A equipe define objetivos e requisitos, avalia a viabilidade e projeta o programa. Segue-se a programação do código-fonte, acompanhada de testes e da preparação da versão a disponibilizar.</p>
 
-            <h3>Análise</h3>
-            <p>A análise começa pelo levantamento dos requisitos, que procura identificar as necessidades de negócio que o software deve satisfazer e resulta numa especificação detalhada do produto, a partir da qual os programadores podem trabalhar.</p>
-            <p>Durante a análise e o projeto, a análise estruturada ajuda a dividir os requisitos do cliente em partes que os programadores podem implementar. A lógica do programa pode ser expressa em diagramas de fluxo de dados, dicionários de dados, pseudocódigo, diagramas de transição de estados ou diagramas entidade-relação. Se o projeto incorporar software legado ainda não modelado, pode ser criado um modelo desse software para facilitar a sua integração com o novo código. Os requisitos funcionais especificam o que o software deve fazer. Os requisitos não funcionais descrevem atributos de qualidade ou impõem restrições de desempenho, segurança, fiabilidade ou facilidade de utilização.</p>
-            
-            <h3>Projeto</h3>
-            <p>O projeto de software abrange decisões sobre a implementação, como escolher linguagens de programação e sistemas de bases de dados, ou organizar o equipemento e as comunicações de rede. Em projetos iterativos, a equipe volta a consultar os usuários à medida que experimenta soluções. Podem participar especialistas em bases de dados, organização de telas e desempenho de servidores. Os projetistas procuram padrões nas funcionalidades para as separar em módulos reutilizáveis com programação orientada a objetos.</p>
-            <p>Um exemplo é o padrão modelo–vista–controlador, que separa a apresentação gráfica da lógica e dos dados da aplicação. A arquitetura de software descreve a estrutura geral do sistema, os seus componentes e as relações e interações entre eles.</p>
-            <p>O projeto arquitetural define essa estrutura, enquanto o projeto detalhado especifica o comportamento interno, as interfaces e as estruturas de dados de cada componente.</p>
-            
-            <h3>Programação</h3>
-            <p>A programação consiste em criar e compreender o código que implementa as funcionalidades pretendidas. A coesão mede quanto os elementos de um módulo estão relacionados entre si, enquanto o acoplamento mede a dependência entre módulos. Em geral, procura-se escrever módulos com alta coesão e baixo acoplamento para facilitar a manutenção e a reutilização. Quando os programadores não seguem as boas práticas, o código pode ficar ineficiente, difícil de compreender ou sem documentação sobre o que faz. A pressão dos prazos aumenta a probabilidade de as boas práticas serem deixadas de lado, o que dificulta os testes, a depuração e a revisão do código. A refatoração reorganiza o código existente sem alterar o seu comportamento externo, por exemplo, para melhorar a estrutura, a legibilidade ou a facilidade de manutenção.</p>
-            <p>O desenvolvimento de software assistido por inteligência artificial recorre a sistemas como os modelos de linguagem de grande escala para gerar e completar código, auxiliar na depuração, reparar programas automaticamente e gerar testes. O código gerado por esses sistemas pode conter erros de funcionamento e vulnerabilidades, pelo que requer revisão, testes e análise de segurança.</p>
+                <section aria-labelledby="metodologias">
+                    <h2 id="metodologias">Metodologias</h2>
+                    <p>A escolha da metodologia depende das características técnicas e organizacionais do projeto e da equipe.</p>
+                    <ul>
+                        <li class="listamain">No método mais simples, conhecido em inglês como <span lang="en">code and fix</span> (programar e corrigir), um programador costuma trabalhar sozinho num projeto pequeno. Depois de ponderar brevemente a finalidade do programa, escreve o código e executa-o para ver se funciona. Quando termina, disponibiliza o produto. O método é útil para protótipos, mas não se presta a programas mais elaborados.</li>
+                        <li class="listamain">No modelo em cascata, as fases seguem uma ordem: viabilidade, análise, projeto, desenvolvimento, garantia da qualidade e implantação. É possível regressar a fases anteriores, mas uma alteração identificada tarde pode obrigar a refazer trabalho.</li>
+                        <li class="listamain">No desenvolvimento iterativo e incremental, o software é aperfeiçoado em ciclos sucessivos e as funcionalidades são entregues por incrementos. As abordagens de desenvolvimento ágil dão prioridade à entrega frequente de software funcional, à colaboração com as partes interessadas e à adaptação a mudanças nos requisitos. Incluem métodos e estruturas de trabalho como Scrum e programação extrema (<abbr title="Extreme Programming" lang="en">XP</abbr>). Os projetos de software de código aberto podem seguir processos e práticas diferentes, consoante os seus requisitos, a estrutura da comunidade e a forma como são governados.</li>
+                    </ul>
+                </section>
 
-            <h3>Testes</h3>
-            <p>Os testes respondem a perguntas a diferentes escalas. Um teste de unidade pode verificar um componente isolado. Um teste de integração verifica se os componentes comunicam corretamente. A validação em condições de uso aproxima os testes das tarefas dos usuários.</p>
-            <p>Os testes de software procuram detetar defeitos, avaliar a qualidade do programa e verificar se este cumpre os requisitos especificados. Podem revelar defeitos e reduzir o risco de falhas, mas não provam que um programa esteja isento de defeitos. A depuração, por sua vez, identifica, analisa e corrige as causas dos defeitos ou das falhas revelados pelos testes.</p>
-            <p>Os testes avaliam a resposta do software a dados válidos e inválidos com técnicas como o particionamento em classes de equivalência e a análise de valores-limite. Podem ainda verificar a validação de dados de entrada e o tratamento de exceções em condições inesperadas.</p>
-            <p>Nas revisões de código, outros programadores examinam o código novo para detetar possíveis defeitos. A garantia da qualidade procura prevenir defeitos ao definir e melhorar os processos de desenvolvimento e de teste, enquanto os testes avaliam a qualidade do produto. A garantia da qualidade é uma responsabilidade de toda a equipe.</p>
-            <p>Pode haver testes ao longo de todo o ciclo de vida, em momentos e com objetivos que dependem da metodologia escolhida. Os testes podem incidir sobre unidades de código, a integração entre componentes, o sistema completo ou a aceitação do produto. Os testes de aceitação verificam se o software satisfaz as necessidades dos usuários, os requisitos do negócio e os critérios de aceitação. Os testes de regressão verificam se correções de defeitos ou novas funcionalidades causaram problemas imprevistos em funcionalidades existentes.</p>
-            <p>Os testes de desempenho incluem os de carga, que medem o comportamento do software sob cargas de trabalho especificadas, e os de esforço, que examinam o seu comportamento no limite da carga prevista ou acima dele. Em aplicações web, os testes de compatibilidade verificam se o programa funciona corretamente em diferentes navegadores, sistemas operativos e dispositivos.</p>
+                <section aria-labelledby="ciclo-de-vida">
+                    <h2 id="ciclo-de-vida">Ciclo de Vida</h2>
+                    <p>Publicada em <time datetime="2026-04">abril de 2026</time>, a segunda edição da norma ISO/IEC/IEEE 12207 define processos para o ciclo de vida do software e substitui a de 2017. Discrimina atividades que podem ser usadas na aquisição, no fornecimento, no desenvolvimento, na operação e na manutenção, desde a conceção até à retirada de serviço. As equipes podem adaptar os processos à organização e ao ciclo de vida escolhido, pois a norma admite a aplicação em paralelo, em ciclos e por incrementos.</p>
 
-            <h3>Produção</h3>
-            <p>Na fase de produção, o software é instalado no ambiente em que os usuários finais lhe podem aceder.[76] A implantação de software pode incluir a configuração desse ambiente, a instalação do programa, a verificação do seu funcionamento e a abertura do acesso. A gestão de versões de lançamento coordena essas atividades para reduzir as perturbações nos serviços para os usuários que já os usam.</p>
-            <p>Os fluxos de integração e entrega contínuas podem automatizar a implantação de versões. Na implantação gradual conhecida como canary release, uma nova versão é disponibilizada inicialmente apenas a uma parte dos usuários ou do tráfego. Se forem detetados problemas graves, é possível interromper a implantação ou repor uma versão anterior que funcione.</p>
-            <p>Depois da implantação, podem ser monitorados indicadores como disponibilidade, tempos de resposta, taxas de erro e utilização de recursos, bem como problemas de segurança, os dados obtidos com o programa em funcionamento podem orientar as correções e as versões seguintes.</p>
+                    <section aria-labelledby="viabilidade">
+                        <h3 id="viabilidade">Viabilidade</h3>
+                        <p>Um estudo de viabilidade avalia se um projeto de software pode ser executado com os recursos e a capacidade técnica disponíveis e dentro das restrições da organização. Pode incluir a comparação de alternativas, a estimativa dos custos e do tempo de desenvolvimento, a identificação dos benefícios esperados e a avaliação dos riscos. A análise pode abranger cinco aspetos:</p>
+                        <ul>
+                            <li class="listamain"><strong>Viabilidade técnica:</strong> disponibilidade da tecnologia, da infraestrutura e dos conhecimentos necessários.</li>
+                            <li class="listamain"><strong>Viabilidade económica:</strong> se os benefícios esperados justificam os custos de desenvolvimento e operação.</li>
+                            <li class="listamain"><strong>Viabilidade operacional:</strong> se o software pode satisfazer as necessidades dos usuários e funcionar no ambiente previsto.</li>
+                            <li class="listamain"><strong>Viabilidade legal:</strong> se o software respeita os requisitos legais e regulamentares aplicáveis.</li>
+                            <li class="listamain"><strong>Viabilidade de calendário:</strong> se o projeto pode ser concluído no prazo exigido.</li>
+                        </ul>
+                    </section>
 
-            <h3>Observabilidade</h3>
-            <p>A observabilidade é a capacidade de compreender o estado interno e o comportamento de um sistema a partir dos dados produzidos durante sua execução. Em aplicações distribuídas, permite investigar problemas que podem envolver diversos serviços, componentes, redes e recursos computacionais. Diferentemente do monitoramento tradicional, que frequentemente acompanha indicadores e condições previamente definidos, a observabilidade procura fornecer informações suficientemente detalhadas para investigar também problemas que não foram antecipados durante o desenvolvimento.</p>
-            <p>Entre os principais sinais de observabilidade estão:</p>
-            <ul>
-                <li class="listamain">Métricas: medidas quantitativas de características do sistema ao longo do tempo, como utilização de processador e memória, número de solicitações, latência e taxas de erro.</li>
-                <li class="listamain">Registros de eventos (logs): registros cronológicos de acontecimentos durante a execução de aplicações e serviços, que podem incluir informações sobre operações, erros e atividades realizadas.</li>
-                <li class="listamain">Rastreamentos distribuídos (distributed traces): registros do percurso de uma solicitação através de diferentes serviços e componentes, permitindo identificar dependências e localizar atrasos ou falhas em sistemas distribuídos.</li>
-            </ul>
-            <p>Esses sinais podem ser correlacionados para facilitar a investigação de incidentes. Por exemplo, uma métrica pode indicar aumento no tempo de resposta de uma aplicação, enquanto os rastreamentos distribuídos identificam qual serviço contribuiu para o atraso e os registros de eventos fornecem informações adicionais sobre as operações realizadas durante a falha.</p>
+                    <section aria-labelledby="analise">
+                        <h3 id="analise">Análise</h3>
+                        <p>A análise começa pelo levantamento dos requisitos, que procura identificar as necessidades de negócio que o software deve satisfazer e resulta numa especificação detalhada do produto, a partir da qual os programadores podem trabalhar.</p>
+                        <p>Durante a análise e o projeto, a análise estruturada ajuda a dividir os requisitos do cliente em partes que os programadores podem implementar. A lógica do programa pode ser expressa em diagramas de fluxo de dados, dicionários de dados, pseudocódigo, diagramas de transição de estados ou diagramas entidade-relação. Se o projeto incorporar software legado ainda não modelado, pode ser criado um modelo desse software para facilitar a sua integração com o novo código. Os requisitos funcionais especificam o que o software deve fazer. Os requisitos não funcionais descrevem atributos de qualidade ou impõem restrições de desempenho, segurança, fiabilidade ou facilidade de utilização.</p>
+                    </section>
 
-            <h3>Manutenção</h3>
-            <p>A manutenção de software modifica um programa existente para corrigir defeitos, adaptar o programa a novos requisitos ou ambientes e melhorar a sua qualidade. O planeamento pode começar antes da entrega, e as modificações prolongam-se pela vida operacional do produto.</p>
-            <p>O Guide to the Software Engineering Body of Knowledge (SWEBOK) e a norma ISO/IEC/IEEE 14764 distinguem quatro categorias principais de manutenção de software:</p>
-            <ul>
-                <li class="listamain">Corretiva: modifica o software para corrigir defeitos identificados. A manutenção corretiva de emergência compreende alterações urgentes destinadas a restabelecer ou preservar a operação até que uma correção definitiva possa ser implementada.</li>
-                <li class="listamain">Adaptativa: ajusta o software a mudanças no ambiente em que funciona, como alterações de hardware, sistemas operacionais, plataformas ou requisitos externos.</li>
-                <li class="listamain">Perfectiva: modifica o software para melhorar atributos de qualidade ou atender a necessidades novas ou modificadas, podendo incluir a ampliação de funcionalidades.</li>
-                <li class="listamain">Preventiva: modifica o software para detectar e corrigir falhas latentes antes que se manifestem durante a operação.</li>
-            </ul>           
-        </div>
+                    <section aria-labelledby="projeto">
+                        <h3 id="projeto">Projeto</h3>
+                        <p>O projeto de software abrange decisões sobre a implementação, como escolher linguagens de programação e sistemas de bases de dados, ou organizar o equipamento e as comunicações de rede. Em projetos iterativos, a equipe volta a consultar os usuários à medida que experimenta soluções. Podem participar especialistas em bases de dados, organização de telas e desempenho de servidores. Os projetistas procuram padrões nas funcionalidades para as separar em módulos reutilizáveis com programação orientada a objetos.</p>
+                        <p>Um exemplo é o padrão modelo–vista–controlador, que separa a apresentação gráfica da lógica e dos dados da aplicação. A arquitetura de software descreve a estrutura geral do sistema, os seus componentes e as relações e interações entre eles.</p>
+                        <p>O projeto arquitetural define essa estrutura, enquanto o projeto detalhado especifica o comportamento interno, as interfaces e as estruturas de dados de cada componente.</p>
+                    </section>
 
-        <div class="anchors">
-            <h2>Neste Artigo</h2>
-            <ul>
-                <li><a href="#">Âncoras</a></li>
-            </ul>
-        </div>
+                    <section aria-labelledby="programacao">
+                        <h3 id="programacao">Programação</h3>
+                        <p>A programação consiste em criar e compreender o código que implementa as funcionalidades pretendidas. A coesão mede quanto os elementos de um módulo estão relacionados entre si, enquanto o acoplamento mede a dependência entre módulos. Em geral, procura-se escrever módulos com alta coesão e baixo acoplamento para facilitar a manutenção e a reutilização. Quando os programadores não seguem as boas práticas, o código pode ficar ineficiente, difícil de compreender ou sem documentação sobre o que faz. A pressão dos prazos aumenta a probabilidade de as boas práticas serem deixadas de lado, o que dificulta os testes, a depuração e a revisão do código. A refatoração reorganiza o código existente sem alterar o seu comportamento externo, por exemplo, para melhorar a estrutura, a legibilidade ou a facilidade de manutenção.</p>
+                        <p>O desenvolvimento de software assistido por inteligência artificial recorre a sistemas como os modelos de linguagem de grande escala para gerar e completar código, auxiliar na depuração, reparar programas automaticamente e gerar testes. O código gerado por esses sistemas pode conter erros de funcionamento e vulnerabilidades, pelo que requer revisão, testes e análise de segurança.</p>
+                    </section>
+
+                    <section aria-labelledby="testes">
+                        <h3 id="testes">Testes</h3>
+                        <p>Os testes respondem a perguntas a diferentes escalas. Um teste de unidade pode verificar um componente isolado. Um teste de integração verifica se os componentes comunicam corretamente. A validação em condições de uso aproxima os testes das tarefas dos usuários.</p>
+                        <p>Os testes de software procuram detetar defeitos, avaliar a qualidade do programa e verificar se este cumpre os requisitos especificados. Podem revelar defeitos e reduzir o risco de falhas, mas não provam que um programa esteja isento de defeitos. A depuração, por sua vez, identifica, analisa e corrige as causas dos defeitos ou das falhas revelados pelos testes.</p>
+                        <p>Os testes avaliam a resposta do software a dados válidos e inválidos com técnicas como o particionamento em classes de equivalência e a análise de valores-limite. Podem ainda verificar a validação de dados de entrada e o tratamento de exceções em condições inesperadas.</p>
+                        <p>Nas revisões de código, outros programadores examinam o código novo para detetar possíveis defeitos. A garantia da qualidade procura prevenir defeitos ao definir e melhorar os processos de desenvolvimento e de teste, enquanto os testes avaliam a qualidade do produto. A garantia da qualidade é uma responsabilidade de toda a equipe.</p>
+                        <p>Pode haver testes ao longo de todo o ciclo de vida, em momentos e com objetivos que dependem da metodologia escolhida. Os testes podem incidir sobre unidades de código, a integração entre componentes, o sistema completo ou a aceitação do produto. Os testes de aceitação verificam se o software satisfaz as necessidades dos usuários, os requisitos do negócio e os critérios de aceitação. Os testes de regressão verificam se correções de defeitos ou novas funcionalidades causaram problemas imprevistos em funcionalidades existentes.</p>
+                        <p>Os testes de desempenho incluem os de carga, que medem o comportamento do software sob cargas de trabalho especificadas, e os de esforço, que examinam o seu comportamento no limite da carga prevista ou acima dele. Em aplicações web, os testes de compatibilidade verificam se o programa funciona corretamente em diferentes navegadores, sistemas operativos e dispositivos.</p>
+                    </section>
+
+                    <section aria-labelledby="producao">
+                        <h3 id="producao">Produção</h3>
+                        <p>Na fase de produção, o software é instalado no ambiente em que os usuários finais lhe podem aceder. A implantação de software pode incluir a configuração desse ambiente, a instalação do programa, a verificação do seu funcionamento e a abertura do acesso. A gestão de versões de lançamento coordena essas atividades para reduzir as perturbações nos serviços para os usuários que já os usam.</p>
+                        <p>Os fluxos de integração e entrega contínuas podem automatizar a implantação de versões. Na implantação gradual conhecida como <span lang="en">canary release</span>, uma nova versão é disponibilizada inicialmente apenas a uma parte dos usuários ou do tráfego. Se forem detetados problemas graves, é possível interromper a implantação ou repor uma versão anterior que funcione.</p>
+                        <p>Depois da implantação, podem ser monitorados indicadores como disponibilidade, tempos de resposta, taxas de erro e utilização de recursos, bem como problemas de segurança. Os dados obtidos com o programa em funcionamento podem orientar as correções e as versões seguintes.</p>
+                    </section>
+
+                    <section aria-labelledby="observabilidade">
+                        <h3 id="observabilidade">Observabilidade</h3>
+                        <p>A observabilidade é a capacidade de compreender o estado interno e o comportamento de um sistema a partir dos dados produzidos durante sua execução. Em aplicações distribuídas, permite investigar problemas que podem envolver diversos serviços, componentes, redes e recursos computacionais. Diferentemente do monitoramento tradicional, que frequentemente acompanha indicadores e condições previamente definidos, a observabilidade procura fornecer informações suficientemente detalhadas para investigar também problemas que não foram antecipados durante o desenvolvimento.</p>
+                        <p>Entre os principais sinais de observabilidade estão:</p>
+                        <ul>
+                            <li class="listamain"><strong>Métricas:</strong> medidas quantitativas de características do sistema ao longo do tempo, como utilização de processador e memória, número de solicitações, latência e taxas de erro.</li>
+                            <li class="listamain"><strong>Registros de eventos (<span lang="en">logs</span>):</strong> registros cronológicos de acontecimentos durante a execução de aplicações e serviços, que podem incluir informações sobre operações, erros e atividades realizadas.</li>
+                            <li class="listamain"><strong>Rastreamentos distribuídos (<span lang="en">distributed traces</span>):</strong> registros do percurso de uma solicitação através de diferentes serviços e componentes, permitindo identificar dependências e localizar atrasos ou falhas em sistemas distribuídos.</li>
+                        </ul>
+                        <p>Esses sinais podem ser correlacionados para facilitar a investigação de incidentes. Por exemplo, uma métrica pode indicar aumento no tempo de resposta de uma aplicação, enquanto os rastreamentos distribuídos identificam qual serviço contribuiu para o atraso e os registros de eventos fornecem informações adicionais sobre as operações realizadas durante a falha.</p>
+                    </section>
+
+                    <section aria-labelledby="manutencao">
+                        <h3 id="manutencao">Manutenção</h3>
+                        <p>A manutenção de software modifica um programa existente para corrigir defeitos, adaptar o programa a novos requisitos ou ambientes e melhorar a sua qualidade. O planeamento pode começar antes da entrega, e as modificações prolongam-se pela vida operacional do produto.</p>
+                        <p>O <cite lang="en">Guide to the Software Engineering Body of Knowledge</cite> (<abbr title="Software Engineering Body of Knowledge">SWEBOK</abbr>) e a norma ISO/IEC/IEEE 14764 distinguem quatro categorias principais de manutenção de software:</p>
+                        <ul>
+                            <li class="listamain"><strong>Corretiva:</strong> modifica o software para corrigir defeitos identificados. A manutenção corretiva de emergência compreende alterações urgentes destinadas a restabelecer ou preservar a operação até que uma correção definitiva possa ser implementada.</li>
+                            <li class="listamain"><strong>Adaptativa:</strong> ajusta o software a mudanças no ambiente em que funciona, como alterações de hardware, sistemas operacionais, plataformas ou requisitos externos.</li>
+                            <li class="listamain"><strong>Perfectiva:</strong> modifica o software para melhorar atributos de qualidade ou atender a necessidades novas ou modificadas, podendo incluir a ampliação de funcionalidades.</li>
+                            <li class="listamain"><strong>Preventiva:</strong> modifica o software para detectar e corrigir falhas latentes antes que se manifestem durante a operação.</li>
+                        </ul>
+                    </section>
+                </section>
+            </article>
+        </main>
+
+        <aside class="anchors">
+            <nav aria-labelledby="titulo-sumario">
+                <h2 id="titulo-sumario">Neste Artigo</h2>
+                <ul>
+                    <li><a href="#metodologias">Metodologias</a></li>
+                    <li>
+                        <a href="#ciclo-de-vida">Ciclo de Vida</a>
+                        <ul>
+                            <li><a href="#viabilidade">Viabilidade</a></li>
+                            <li><a href="#analise">Análise</a></li>
+                            <li><a href="#projeto">Projeto</a></li>
+                            <li><a href="#programacao">Programação</a></li>
+                            <li><a href="#testes">Testes</a></li>
+                            <li><a href="#producao">Produção</a></li>
+                            <li><a href="#observabilidade">Observabilidade</a></li>
+                            <li><a href="#manutencao">Manutenção</a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </nav>
+        </aside>
     </div>
 
-    <div class="footer">
-
-    </div>
+    <footer class="footer">
+        <p>Página criada para fins de estudo. Não é um site oficial da Wikipédia.</p>
+    </footer>
 </body>
 </html>

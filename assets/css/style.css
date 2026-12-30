@@ -4,6 +4,18 @@ body, html {
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
 
+.skip-link { position: absolute; left: -9999px; }
+.skip-link:focus { left: 1rem; top: 1rem; background: #fff; color: #000; padding: .5rem 1rem; z-index: 10; }
+
+a:focus-visible { outline: 3px solid #1a5fb4; outline-offset: 2px; }
+
+img { max-width: 100%; height: auto; }
+body { line-height: 1.5; }
+
+@media (max-width: 700px) {
+  .content { display: block; } /* ajuste conforme o seu layout */
+}
+
 ul { 
     list-style: none; 
     padding-left: 5px; 
